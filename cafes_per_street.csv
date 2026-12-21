@@ -1,0 +1,184 @@
+addr:street,cafe_count,district,lat,lon
+Mannerheimintie,15,Kamppi,60.17315543666667,24.934496277112437
+Fredrikinkatu,12,Kamppi,60.165467825,24.93549265
+Aleksanterinkatu,12,Kluuvi,60.168709041666666,24.944526800000002
+Pohjoisesplanadi,7,Kluuvi,60.167872571428575,24.945137414285714
+Hämeentie,7,Kallio,60.192528828571426,24.96349035714286
+Annankatu,6,Kamppi,60.166505099999995,24.93724718333333
+Eerikinkatu,6,Kamppi,60.166143516666665,24.93234766666667
+Kaivokatu,5,Kluuvi,60.170487200000004,24.9409133
+Mariankatu,5,Kruununhaka,60.172227199999995,24.95654596
+Kantelettarentie,5,Kaarela,60.23699896000001,24.8912455
+Pursimiehenkatu,5,Punavuori,60.15993806,24.93891454
+Itäkatu,5,Vartiokylä,60.2110779,25.081229200000003
+Liisankatu,4,Kruununhaka,60.174246475000004,24.95491285
+Runeberginkatu,4,Etu-Töölö,60.17489415,24.923494875
+Unioninkatu,4,Kruununhaka,60.172093225,24.950902525
+Hermannin rantatie,4,Sörnäinen,60.188593725000004,24.978645925000002
+Bulevardi,3,Kamppi,60.16539816666667,24.939624866666666
+Itämerenkatu,3,Länsisatama,60.1631338,24.911939166666667
+Albertinkatu,3,Punavuori,60.160245800000006,24.93893506666667
+Uudenmaankatu,3,Kamppi,60.1644051,24.940311100000002
+Urho Kekkosen katu,3,Kamppi,60.169023333333335,24.932570066666667
+Museokatu,3,Etu-Töölö,60.1750088,24.92499463333333
+Helsinginkatu,3,Alppiharju,60.18723596666666,24.95415543333333
+Kaisaniemenkatu,3,Kluuvi,60.17219446666667,24.9477388
+Kalevankatu,3,Kamppi,60.16617316666666,24.934370033333334
+Korkeavuorenkatu,3,Ullanlinna,60.161433233333334,24.946468766666666
+Lauttasaarentie,3,Lauttasaari,60.161049,24.887969058093717
+Simonkatu,3,Kamppi,60.168723366666676,24.93575016666667
+Vuorikatu,3,Kluuvi,60.17142406666667,24.947434966666666
+Laamannintie,2,Tuomarinkylä,60.2756047,24.954381249999997
+Merisatamanranta,2,Eira,60.15491035,24.946204923715797
+Päijänteentie,2,Vallila,60.19184025,24.961519000000003
+Tamminiementie,2,Meilahti,60.19059315,24.883393650000002
+Siltasaarenkatu,2,Kallio,60.18174725,24.9496293
+Pakilantie,2,Pakila,60.246586750000006,24.9229506
+Porthaninkatu,2,Kallio,60.18256475,24.95259015
+Punavuorenkatu,2,Punavuori,60.16084945,24.9371513
+Pohjoinen Hesperiankatu,2,Taka-Töölö,60.17717625,24.921355
+Sandelsinkatu,2,Taka-Töölö,60.17881385,24.9232748
+Metsäpurontie,2,Oulunkylä,60.22975165,24.9298433
+Kuninkaantammentie,2,Kaarela,60.2662573,24.896969149999997
+Kanavaranta,2,Katajanokka,60.169030125000006,24.96180645858983
+Lönnrotinkatu,2,Kamppi,60.164917200000005,24.93401815
+Eteläesplanadi,2,Kaartinkaupunki,60.16707585,24.948338749999998
+Elielinaukio,2,Kluuvi,60.172426849999994,24.9399482
+Kaarlenkatu,2,Kallio,60.18658215,24.951756850000002
+Hitsaajankatu,2,Herttoniemi,60.1931874,25.032365300000002
+Fredikanterassi,2,Pasila,60.1987032,24.9307474
+Iso Roobertinkatu,2,Punavuori,60.1624611,24.9395096
+Agricolankatu,2,Kallio,60.18435235,24.9527322
+Aleksis Kiven katu,2,Alppiharju,60.189398,24.95712795
+Tehtaankatu,2,Punavuori,60.158064749999994,24.93880015
+Vallisaarenpolku,2,Suomenlinna,60.13753735,25.007925027726984
+Yrjönkatu,2,Kamppi,60.16812435,24.93861735
+Topeliuksenkatu,2,Taka-Töölö,60.18377565,24.91812475
+Kaarelan raitti,1,Kaarela,60.2461547,24.8919609
+Jätkäsaarenkuja,1,Länsisatama,60.158229,24.9171649
+Jyrängöntie,1,Kumpula,60.2024132,24.9575576
+Johanneksenkuja,1,Ullanlinna,60.1614808,24.945519
+Itäreimarinkuja,1,Vuosaari,60.2101829,25.1599097
+Jauhokuja,1,Vartiokylä,60.2243031,25.0777342
+Intiankatu,1,Kumpula,60.2084991,24.9664618
+Itälahdenpolku,1,Lauttasaari,60.1468171,24.88333231574554
+Huopalahdentie,1,Munkkiniemi,60.2103619,24.8790544
+Ilmattarentie,1,Käpylä,60.2086838,24.9391518
+Hammarskjöldintie,1,Taka-Töölö,60.1896243,24.9315798
+Hammarskiöldintie,1,Taka-Töölö,60.1887782,24.9299875
+Harbonkatu,1,Vuosaari,60.1977928,25.1283537
+Hiekkarannantie,1,Etu-Töölö,60.1748932,24.9147288
+Hietalahdentori,1,Kamppi,60.1620548,24.929299201807225
+Hiihtomäentie,1,Herttoniemi,60.2039117,25.0334451
+Eurantie,1,Vallila,60.1955427,24.960774
+Fahlanderin puistokuja,1,Länsisatama,60.1687163,24.9120604
+Gunillantie,1,Laajasalo,60.1693323,25.0333071
+Fleminginkatu,1,Kallio,60.1847596,24.9532812
+Gustaf Hällströmin katu,1,Kumpula,60.2048979,24.9628913
+Haapaniemenkatu,1,Sörnäinen,60.1815183,24.9570566
+Arkadiankatu,1,Kamppi,60.1713067,24.9344616
+Asema-aukio,1,Kluuvi,60.170758,24.9390144
+Ateneuminkuja,1,Kluuvi,60.1697945,24.9446452
+Bruno Granholmin kuja,1,Vallila,60.1929776,24.9467513
+Elisabeth Kochin tie,1,Vallila,60.2,24.9580234
+Ehrenströmintie,1,Kaivopuisto,60.15516625,24.95161164697059
+Emilienpolku,1,Laajasalo,60.1808757,25.0343657
+Erottajankatu,1,Kaartinkaupunki,60.1648909,24.9443608
+Eskolantie,1,Pukinmäki,60.2461838,24.9922026
+Eteläranta,1,Kaartinkaupunki,60.1662672,24.9527557
+Akseli,1,Suutarila,60.2858615,25.0168426
+Aino Acktén tie,1,Haaga,60.2257546,24.8943958
+"Asemahalli, Kaivokatu",1,Kluuvi,60.1712378,24.9415616
+Asemapäällikönkatu,1,Pasila,60.1991679,24.9416472
+Käenkuja,1,Sörnäinen,60.1861049,24.9620043
+Kylätie,1,Haaga,60.2178085,24.8933323
+Kylänvanhimmantie,1,Oulunkylä,60.2282865,24.9635821
+Kuubankatu,1,Länsisatama,60.154313,24.9083734
+Kirkkokatu,1,Kruununhaka,60.1708694,24.957661
+Laulurastaantie,1,Tapaninkylä,60.2573011,24.9982668
+Lasipalatsi,1,Kamppi,60.1698285,24.9371253
+Laulukuja,1,Kaarela,60.2377502,24.8890086
+Kuikkarinne,1,Lauttasaari,60.1556059,24.872516118906812
+Kotkankatu,1,Alppiharju,60.191589,24.9417619
+Koskelantie,1,Käpylä,60.2131583,24.9571163
+Korsutie,1,Pitäjänmäki,60.2254806,24.8670513
+Keskuskatu,1,Kluuvi,60.1683307,24.9435357
+Kauppatori,1,Kaartinkaupunki,60.1676141,24.9541615
+Klaneettitie,1,Kaarela,60.2388805,24.8760178
+Kettutie,1,Herttoniemi,60.2045429,25.0348056
+Kluuvikatu,1,Kluuvi,60.1685053,24.9476859
+Kolmas linja,1,Kallio,60.18242,24.948803
+Kopernikuksentie,1,Ullanlinna,60.1619775,24.9519182
+Kallvikinniementie,1,Vuosaari,60.2005168,25.13486257854227
+Kanavakatu,1,Katajanokka,60.1663425,24.9648463
+Kampinkuja,1,Kamppi,60.1681411,24.9306796
+Karavaanikatu,1,Vuosaari,60.2076025,25.1181479
+Karhusaarentie,1,Karhusaari,60.2503042,25.2376629
+Kasarmikatu,1,Kaartinkaupunki,60.1660145,24.9475498
+Katajanokanlaituri,1,Katajanokka,60.1659476,24.9614288
+Kalkkihiekantie,1,Vuosaari,60.2019712,25.1433381
+Kaisaniemenranta,1,Kluuvi,60.1768207,24.941296031451618
+Myllykallionrinne,1,Lauttasaari,60.1584722,24.869037
+Mustikkamaantie,1,Mustikkamaa-Korkeasaari,60.1817189,24.9987401
+Munkkiniemen puistotie,1,Munkkiniemi,60.197288,24.8818295
+Mischan ja Maschan aukio,1,Mustikkamaa-Korkeasaari,60.1767695,24.9832585
+Metsäläntie,1,Oulunkylä,60.2210371,24.9162233
+Meri Perttilän polku,1,Laajasalo,60.1603875,25.09502067496026
+Meri-Rastilan kuja,1,Vuosaari,60.2040372,25.118885
+Merikannontie,1,Taka-Töölö,60.180167299999994,24.911787282838986
+Mechelininkatu,1,Taka-Töölö,60.1848038,24.916323
+Maneesikatu,1,Kruununhaka,60.173442,24.9584438
+Melkonkatu,1,Lauttasaari,60.1536936,24.8812588
+Linnavuorentie,1,Vartiokylä,60.2232842,25.1151161
+Linnunlauluntie,1,Kallio,60.181298049999995,24.9371025
+Livornonkatu,1,Länsisatama,60.1579733,24.9157533
+Länsisatamankatu,1,Länsisatama,60.1588082,24.9104742
+Malminkaari,1,Malmi,60.2509865,25.0125873
+Laivalahden puistotie,1,Herttoniemi,60.1881055,25.0306787
+Laajalahdentie,1,Munkkiniemi,60.1985805,24.8758643
+Laajalahden aukio,1,Munkkiniemi,60.1982256,24.8764194
+Lapinlahdenkatu,1,Kamppi,60.1666969,24.929714
+Perämiehenkatu,1,Punavuori,60.1585918,24.9345273
+Pikku Satamakatu,1,Katajanokka,60.1654361,24.9674431
+Pihlajamäentie,1,Malmi,60.2412656,25.0213491
+Piianpolku,1,Kaarela,60.2442501,24.8578165
+Pohjoinen Rautatiekatu,1,Etu-Töölö,60.1700397,24.9279905
+Opastinsilta,1,Pasila,60.1991805,24.9394531
+Oulunkyläntie,1,Koskela,60.2205315,24.9630235
+Myllypurontie,1,Vartiokylä,60.2236682,25.0770344
+Neljäs linja,1,Kallio,60.1823256,24.9528809
+Niittylänpolku,1,Oulunkylä,60.2196154,24.9356051
+Neitsytpolku,1,Ullanlinna,60.1580911,24.9490741
+Mäkelänkatu,1,Vallila,60.1996496,24.9474052
+Sahaajankatu,1,Herttoniemi,60.2063168,25.0520591
+Roihuvuorentie,1,Herttoniemi,60.1983227,25.0577247
+Ratsastie,1,Ruskeasuo,60.1988764,24.9109895
+Ristipellontie,1,Konala,60.2414613,24.8435288
+Ratavartijankatu,1,Pasila,60.196748,24.9362432
+Rantapaadentie,1,Vuosaari,60.1872494,25.1446455
+Puutarhurinkuja,1,Haaga,60.2079585,24.8929988
+Radiokatu,1,Pasila,60.2042661,24.9170772
+Puustellintie,1,Kaarela,60.2472504,24.8581922
+Pohjolankatu,1,Käpylä,60.2164835,24.9540099
+Pekanraitti,1,Malmi,60.2512087,25.0163806
+Sörnäisten rantatie,1,Sörnäinen,60.1834425,24.962522
+Sörnäistenkatu,1,Hermanni,60.1897793,24.9688752
+Sturenkatu,1,Vallila,60.1940464,24.9556446
+Siltavuorenranta,1,Kruununhaka,60.1763801,24.9531577
+Satamakatu,1,Katajanokka,60.1677726,24.9626078
+Töölöntorinkatu,1,Taka-Töölö,60.1785748,24.9251754
+Töölönlahdenkatu,1,Kluuvi,60.1725584,24.9374366
+Työpajankatu,1,Sörnäinen,60.1888294,24.9765093
+Torkkelinkatu,1,Kallio,60.184469,24.9550781
+Telakkakatu,1,Länsisatama,60.1570869,24.9335223
+Tarkk'ampujankatu,1,Ullanlinna,60.1609531,24.9431114
+Urheilukalastajankuja,1,Vuosaari,60.2026162,25.1596722
+Uutelantie,1,Vuosaari,60.2022484,25.16219793378224
+Vaasankatu,1,Alppiharju,60.1884523,24.9585704
+Vaakalinnuntie,1,Käpylä,60.2134212,24.9421966
+Varjakanvalkama,1,Vartiokylä,60.21480055,25.11757535
+Vauhtitie,1,Taka-Töölö,60.1906641,24.93064299309091
+Viides linja,1,Kallio,60.1836377,24.951961
+Verkkosaarenkatu,1,Sörnäinen,60.1899151,24.9824676
+Välimerenkatu,1,Länsisatama,60.1587094,24.915383
+liisankatu,1,Kruununhaka,60.174253,24.9557174

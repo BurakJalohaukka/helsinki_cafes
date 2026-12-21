@@ -1,0 +1,9 @@
+cluster,cafe_count,district,lat,lon,top_streets
+2,60,Kluuvi,60.16892,24.94437,Aleksanterinkatu (12); Pohjoisesplanadi (7); Kaivokatu (5); Mannerheimintie (4); Eteläesplanadi (2)
+0,39,Kamppi,60.16832,24.93552,Mannerheimintie (6); Annankatu (5); Fredrikinkatu (4); Eerikinkatu (3); Urho Kekkosen katu (3)
+7,12,Pasila,60.19869,24.93153,Fredikanterassi (2)
+3,10,Punavuori,60.16056,24.94023,Pursimiehenkatu (4); Albertinkatu (3); Fredrikinkatu (1); Punavuorenkatu (1); Tarkk'ampujankatu (1)
+5,8,Vartiokylä,60.21109,25.08139,Itäkatu (4)
+1,7,Kamppi,60.16473,24.93709,Fredrikinkatu (4); Bulevardi (2); Uudenmaankatu (1)
+4,7,Kluuvi,60.17182,24.94756,Kaisaniemenkatu (3); Vuorikatu (3)
+6,6,Pasila,60.20275,24.93476,
