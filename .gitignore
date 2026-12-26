@@ -1,4 +1,27 @@
-cache/
-.ipynb_checkpoints/
-.git/
+# Secrets — never commit
+.env
+.env.*
+*.pem
+
+# Backup / checkpoint artefacts
 backup/
+Backups/
+*.bak
+.ipynb_checkpoints/
+
+# Cache
+__pycache__/
+*.py[cod]
+.cache/
+cache/
+~$*
+
+# Notebook outputs (contain no secrets, but noise)
+*.nbconvert.ipynb
+
+# Big generated data — decide per file what you want in the repo
+cafes_cache_v3.geojson
+
+# OS noise
+.DS_Store
+Thumbs.db

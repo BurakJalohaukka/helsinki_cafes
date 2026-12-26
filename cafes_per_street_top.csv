@@ -1,0 +1,74 @@
+addr:street,cafe_count,district,lat,lon
+Mannerheimintie,13,Kamppi,60.17144642307692,24.936751046153844
+Fredrikinkatu,12,Kamppi,60.165467825,24.93549265
+Aleksanterinkatu,12,Kluuvi,60.168709041666666,24.944526800000002
+Annankatu,6,Kamppi,60.166505099999995,24.93724718333333
+Eerikinkatu,6,Kamppi,60.166143516666665,24.93234766666667
+Pohjoisesplanadi,6,Kluuvi,60.16795093333334,24.94550323333333
+Pursimiehenkatu,5,Punavuori,60.15993806,24.93891454
+Mariankatu,5,Kruununhaka,60.172227199999995,24.95654596
+Kaivokatu,5,Kluuvi,60.170487200000004,24.9409133
+Itäkatu,5,Vartiokylä,60.2110779,25.081229200000003
+Liisankatu,4,Kruununhaka,60.174246475000004,24.95491285
+Hämeentie,4,Kallio,60.1833033,24.9578103
+Unioninkatu,4,Kruununhaka,60.172093225,24.950902525
+Simonkatu,3,Kamppi,60.168723366666676,24.93575016666667
+Kaisaniemenkatu,3,Kluuvi,60.17219446666667,24.9477388
+Albertinkatu,3,Punavuori,60.160245800000006,24.93893506666667
+Bulevardi,3,Kamppi,60.16539816666667,24.939624866666666
+Uudenmaankatu,3,Kamppi,60.1644051,24.940311100000002
+Vuorikatu,3,Kluuvi,60.17142406666667,24.947434966666666
+Kalevankatu,3,Kamppi,60.16617316666666,24.934370033333334
+Urho Kekkosen katu,3,Kamppi,60.169023333333335,24.932570066666667
+Pohjoinen Hesperiankatu,2,Taka-Töölö,60.17717625,24.921355
+Agricolankatu,2,Kallio,60.18435235,24.9527322
+Porthaninkatu,2,Kallio,60.18256475,24.95259015
+Sandelsinkatu,2,Taka-Töölö,60.17881385,24.9232748
+Kaarlenkatu,2,Kallio,60.18658215,24.951756850000002
+Iso Roobertinkatu,2,Punavuori,60.1624611,24.9395096
+Punavuorenkatu,2,Punavuori,60.16084945,24.9371513
+Lönnrotinkatu,2,Kamppi,60.164917200000005,24.93401815
+Fredikanterassi,2,Pasila,60.1987032,24.9307474
+Yrjönkatu,2,Kamppi,60.16812435,24.93861735
+Topeliuksenkatu,2,Taka-Töölö,60.18377565,24.91812475
+Siltasaarenkatu,2,Kallio,60.18174725,24.9496293
+Elielinaukio,2,Kluuvi,60.172426849999994,24.9399482
+Ateneuminkuja,1,Kluuvi,60.1697945,24.9446452
+"Asemahalli, Kaivokatu",1,Kluuvi,60.1712378,24.9415616
+Asema-aukio,1,Kluuvi,60.170758,24.9390144
+Arkadiankatu,1,Kamppi,60.1713067,24.9344616
+Asemapäällikönkatu,1,Pasila,60.1991679,24.9416472
+Kaisaniemenranta,1,Kluuvi,60.1768207,24.941296031451618
+Jauhokuja,1,Vartiokylä,60.2243031,25.0777342
+Maneesikatu,1,Kruununhaka,60.173442,24.9584438
+Lasipalatsi,1,Kamppi,60.1698285,24.9371253
+Linnavuorentie,1,Vartiokylä,60.2232842,25.1151161
+Linnunlauluntie,1,Kallio,60.18129805,24.9371025
+Kirkkokatu,1,Kruununhaka,60.1708694,24.957661
+Kluuvikatu,1,Kluuvi,60.1685053,24.9476859
+Kolmas linja,1,Kallio,60.18242,24.948803
+Lapinlahdenkatu,1,Kamppi,60.1666969,24.929714
+Keskuskatu,1,Kluuvi,60.1683307,24.9435357
+Kampinkuja,1,Kamppi,60.1681411,24.9306796
+Fleminginkatu,1,Kallio,60.1847596,24.9532812
+Hammarskiöldintie,1,Taka-Töölö,60.1887782,24.9299875
+Hammarskjöldintie,1,Taka-Töölö,60.1896243,24.9315798
+Hietalahdentori,1,Kamppi,60.1620548,24.929299201807225
+Opastinsilta,1,Pasila,60.1991805,24.9394531
+Mechelininkatu,1,Taka-Töölö,60.1848038,24.916323
+Ratavartijankatu,1,Pasila,60.196748,24.9362432
+Runeberginkatu,1,Taka-Töölö,60.1797009,24.9233551
+Radiokatu,1,Pasila,60.2042661,24.9170772
+Merikannontie,1,Taka-Töölö,60.1801673,24.911787282838986
+Neljäs linja,1,Kallio,60.1823256,24.9528809
+Myllypurontie,1,Vartiokylä,60.2236682,25.0770344
+Perämiehenkatu,1,Punavuori,60.1585918,24.9345273
+Siltavuorenranta,1,Kruununhaka,60.1763801,24.9531577
+Töölöntorinkatu,1,Taka-Töölö,60.1785748,24.9251754
+Töölönlahdenkatu,1,Kluuvi,60.1725584,24.9374366
+Torkkelinkatu,1,Kallio,60.184469,24.9550781
+Tehtaankatu,1,Punavuori,60.1579505,24.9355791
+Vauhtitie,1,Taka-Töölö,60.1906641,24.93064299309091
+Varjakanvalkama,1,Vartiokylä,60.21480055,25.11757535
+Viides linja,1,Kallio,60.1836377,24.951961
+liisankatu,1,Kruununhaka,60.174253,24.9557174
