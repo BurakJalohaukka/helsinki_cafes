@@ -19,7 +19,7 @@ cache/
 # Notebook outputs (contain no secrets, but noise)
 *.nbconvert.ipynb
 
-# Big generated data — decide per file what you want in the repo
+# Generated data
 cafes_cache_v3.geojson
 
 # OS noise
