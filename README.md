@@ -2,6 +2,7 @@
 
 *An analysis of coffee-shop locations using OpenStreetMap data*
 
+
 ## 1. Introduction
 
 Personal project using Open Street Maps for cafe distribution in Helsinki and concentration.
@@ -46,6 +47,8 @@ The two central districts dominate: **Kluuvi (63 cafes) and Kamppi (62)** togeth
 The top eight districts hold **246 cafes, 52% of the city total**, while 26 of the 59 districts have five or fewer.
 
 ![District chart](images/cafes_per_district.png)
+
+[Helsinki Coffee Guide Website](https://coffeeguide.fi/en/cafes/helsinki/) records 340 coffee shops in Helsinki. Majority of the cafes found in this project is also found in their list and some more. This is probably due to their focus being on specialy coffee and roasteries. 
 
 
 ### 3.2 A handful of streets carry a large share of cafes
