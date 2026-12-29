@@ -48,6 +48,8 @@ The top eight districts hold **246 cafes, 52% of the city total**, while 26 of t
 
 ![District chart](images/cafes_per_district.png)
 
+![All cafes pinned](images/cafes_pins.png)
+
 [Helsinki Coffee Guide Website](https://coffeeguide.fi/en/cafes/helsinki/) records 340 coffee shops in Helsinki. Majority of the cafes found in this project is also found in their list and some more. This is probably due to their focus being on specialy coffee and roasteries. 
 
 
@@ -74,6 +76,8 @@ City-wide DBSCAN identified **8 clusters covering 149 of 471 cafes (32%)**. The 
 - **Kluuvi centre (60 cafes)** - are on Aleksanterinkatu, Pohjoisesplanadi and Kaivokatu, i.e. the central railway station - **Kamppi (39 cafes)** - around Mannerheimintie. Annankatu and Frederikinkatu.
 
 Outside the centre, distinct clusters appear at **Pasila** (two clusters, 12 and 6 cafes), Punavuori (10 around Pursimiehenkatu), **Vartiokylä** (8, along Itäkatu) and Kamppi/Kallio edge cluster (7, Frederikinkatu).
+
+![Top 8 districts pins](images/cafes_pins_top.png)
 
 ### 3.4 Cafes in the core are shoulder-to-shoulder
 
