@@ -45,7 +45,7 @@ The two central districts dominate: **Kluuvi (63 cafes) and Kamppi (62)** togeth
 
 The top eight districts hold **246 cafes, 52% of the city total**, while 26 of the 59 districts have five or fewer.
 
-![District chart: images/cafes_per_district.png]
+![District chart](images/cafes_per_district.png)
 
 
 ### 3.2 A handful of streets carry a large share of cafes
@@ -72,4 +72,52 @@ City-wide DBSCAN identified **8 clusters covering 149 of 471 cafes (32%)**. The 
 
 Outside the centre, distinct clusters appear at **Pasila** (two clusters, 12 and 6 cafes), Punavuori (10 around Pursimiehenkatu), **Vartiokylä** (8, along Itäkatu) and Kamppi/Kallio edge cluster (7, Frederikinkatu).
 
+### 3.4 Cafes in the core are shoulder-to-shoulder
+
+Nearest-neighbour distances in the top eight districts: 
+
+- **Median: 36m**
+- Mean: 72 m
+- 10th percentile: 10 m
+- 90th percentile : 128 m
+
+A median of 36 m means the typical cafe in the core has its closest competitor is nearby and 10% of cafes have another cafe within 10 m.
+
+### 3.5 Case area: Etu-Töölö and Taka-Töölö
+
+The two districts hold **31 cafes** (Etu-Töölö 12, Taka-Töölö 19). Taka-Töölö outperforms its neighbour despite being more residential, reflecting its Olympic Stadium / Töölöntori area. Runeberginkatu (4 cafes) is the area's busiest street.
+
+The street-level pin map (cafes_pins_toolo.png) shows cafes distributed along district's main roads rather than forming a single node like city centre.
+
+![Töölö Area pin map](images/cafes_pins_toolo.png)
+
+## Figures
+
+| File | Content |
+|---|---|
+| cafes_per_district.png | Café count per district (bar chart) |
+| cafes_hexbin.png | City-wide density (log count per hexagon) |
+| cafes_clusters.png | DBSCAN clusters, city-wide |
+| cafes_hexbin_top.png | Density in the top-8 districts |
+| cafes_clusters_top.png | Clusters in the top-8 districts |
+| cafes_pins_top.png | One dot per café, top-8 districts, street basemap |
+| cafes_pins_toolo.png | One dot per café, Etu-/Taka-Töölö, street basemap |
+| cafes_pins.png | One dot per café, all of Helsinki, street basemap |
+
+Full tables are provided as CSV: cafés with district assignment (`cafes_with_district.csv`), counts per district and per street, and cluster summaries.
+
+## 5. Limitations
+
+- **OSM completeness varies geographically.** A district with zero recorded cafés may have unmapped cafés rather than no cafés. Districts central Helsinki are relatively well mapped; peripheral areas less so.
+- **Snapshot in time.** OSM data changes continuously; counts reflect the fetch date of the analysis.
+- **Cluster parameters are judgment calls.** eps = 120 m / min 6 cafés produce the reported clusters; different values would merge or split them. The conclusions about the two dominant centre clusters are robust to reasonable variation.
+- **`shop=coffee_shop` and chains.** The café definition follows OSM tagging conventions, which include coffee-shop chains; indoor-only kiosks inside department stores may be underrepresented.
+
+## 6. Data sources and credits
+
+- **Café locations and district boundaries:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), data licensed under the Open Database License (ODbL). Fetched via the Overpass API using OSMnx.
+- **Street basemaps in the pin-map figures:** © OpenStreetMap contributors, © CARTO (CARTO Positron raster tiles).
+- Geocoding and routing libraries: OSMnx, GeoPandas, scikit-learn (DBSCAN), contextily, Matplotlib.
+
+*Figure captions in this report should carry: "Basemap © OpenStreetMap contributors, © CARTO. Data: © OpenStreetMap contributors (ODbL)." for any map reproduced from the pin maps; plain "© OpenStreetMap contributors (ODbL)" for plots derived only from OSM data (bar chart, hexbin, cluster maps).*
 
